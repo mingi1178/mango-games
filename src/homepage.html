@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="{{language}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f0">
+  <meta name="description" content="{{description}}">
+  <link rel="canonical" href="{{canonicalUrl}}">
+{{alternateLinks}}
+  <link rel="icon" type="image/png" href="{{rootPath}}assets/mango-logo.png">
+  <link rel="stylesheet" href="{{rootPath}}style.css">
+  <title>{{title}}</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">{{skipLink}}</a>
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top"><span class="fruit"><img src="{{rootPath}}assets/mango-logo.png" width="2000" height="2000" alt=""></span>{{brand}}</a>
+      <nav aria-label="{{mainNav}}">
+        <a href="#games">{{games}}</a>
+        <a href="#studio">{{studio}}</a>
+        <a href="mailto:mingijeong1178@gmail.com">{{contact}} <span aria-hidden="true">↗</span></a>
+{{languageLinks}}
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="wrap hero" aria-labelledby="hero-heading">
+      <div class="hero-copy">
+        <h1 id="hero-heading">{{heroTitle}}<br><em>{{heroEmphasis}}</em></h1>
+        <p>{{heroDescription}}</p>
+        <a class="button" href="#games">{{heroAction}} <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="hero-visual">
+        <div class="hero-board" role="img" aria-label="{{heroBoardAlt}}"></div>
+        <figcaption><span>Crosswall</span><span>{{heroBoardCaption}}</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="game-section" id="games" aria-labelledby="games-heading">
+      <div class="wrap">
+        <h2 id="games-heading">{{games}}</h2>
+        <div class="game-grid">
+          <article class="game-card">
+            <div class="game-image crosswall-image">
+              <img src="{{rootPath}}assets/crosswall-play.png" width="1080" height="1920" loading="lazy" alt="{{crosswallImageAlt}}">
+            </div>
+            <div class="game-info">
+              <div class="game-heading">
+                <img class="game-icon" src="{{rootPath}}assets/crosswall-icon.png" width="48" height="48" alt="">
+                <div><h3>Crosswall</h3><p class="game-status">{{crosswallStatus}}</p></div>
+              </div>
+              <p>{{crosswallDescription}}</p>
+              <a class="game-link" href="https://mingi1178.github.io/crosswall-demo2/">{{crosswallDemo}} <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="game-card">
+            <div class="game-image teaser-image" aria-hidden="true">
+              <span class="teaser-mark">?</span>
+            </div>
+            <div class="game-info">
+              <h3>{{nextGame}}</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap studio" id="studio" aria-labelledby="studio-heading">
+      <h2 id="studio-heading">{{studioTitle}}</h2>
+      <div>
+        <p>{{studioDescription}}</p>
+        <a class="game-link" href="mailto:mingijeong1178@gmail.com">{{studioContact}} <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="wordmark" href="#top"><span class="fruit"><img src="{{rootPath}}assets/mango-logo.png" width="2000" height="2000" alt=""></span>{{brand}}</a>
+      <nav aria-label="{{supportNav}}">
+        <a href="{{rootPath}}crosswall-support/privacy.html">{{privacyPolicy}}</a>
+        <a href="{{rootPath}}crosswall-support/delete-account.html">{{deleteAccount}}</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
