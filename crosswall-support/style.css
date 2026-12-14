@@ -30,8 +30,10 @@ h1 { margin: 0; font-size: clamp(2rem, 6vw, 3.25rem); }
 h2 { margin: 0 0 0.55rem; font-size: 1.2rem; }
 p { margin: 0.6rem 0 0; }
 section { margin-top: 1.85rem; }
-ol { padding-left: 1.4rem; }
+ol, ul { margin: 0.6rem 0 0; padding-left: 1.4rem; }
 li + li { margin-top: 0.4rem; }
+table { width: 100%; margin-top: 0.8rem; border-collapse: collapse; font-size: 0.95rem; }
+th, td { padding: 0.5rem 0.75rem 0.5rem 0; border-bottom: 1px solid #ccd8cc; text-align: left; vertical-align: top; }
 a { color: #235b43; text-underline-offset: 0.15em; overflow-wrap: anywhere; }
 
 .button {
